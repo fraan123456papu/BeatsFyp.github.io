@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca - BeatsFyp</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>BeatsFyp</h1>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="upload.html">Subir canción</a>
+                <a href="library.html" class="active">Biblioteca</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="library-section">
+            <h2>Biblioteca de Canciones</h2>
+            <div id="songsContainer" class="songs-container">
+                <p class="loading">Cargando canciones...</p>
+            </div>
+        </section>
+
+        <div id="audioPlayer" class="audio-player hidden">
+            <div class="player-info">
+                <span id="playerTitle">Canción</span>
+                <span id="playerArtist">Artista</span>
+            </div>
+            <audio id="audioElement" controls></audio>
+            <button id="closePlayer" class="btn btn-small">Cerrar</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 BeatsFyp. Plataforma para productores musicales.</p>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
